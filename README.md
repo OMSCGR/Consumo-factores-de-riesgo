@@ -1,3 +1,2 @@
 - 💊 Consumo de drogas legales e ilegales: factores individuales, escolares, familiares y de pares: https://omscgr.github.io/Consumo-factores-de-riesgo/
-- 💻 Notebook: https://colab.research.google.com/drive/1Z35nXuvrWw5fxOfQItmUdKlnuHZo1fue?usp=sharing
 - 💾 bbdd: https://mdmqdireccioninformatica-my.sharepoint.com/:u:/g/personal/valeria_ocampo_quito_gob_ec/IQCSc6_jIh2OQYc77IqFFH-cAYEVfoDTBtZWtEJJ_0VTyUw?e=NwSfEJ
